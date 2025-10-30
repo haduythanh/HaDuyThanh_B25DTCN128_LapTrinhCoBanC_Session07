@@ -2,7 +2,7 @@
 #include <math.h>
 
 int main() {
-    int n, temp, sochuso = 0, sochuso = 0;
+    int n, temp, sochuso = 0, total = 0;
 
     printf("Nhap so nguyen n: ");
     scanf("%d", &n);
@@ -31,4 +31,5 @@ int main() {
 	
     return 0;
 }
+
 
